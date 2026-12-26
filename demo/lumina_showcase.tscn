@@ -1,0 +1,426 @@
+[gd_scene format=3 uid="uid://xvlr5qtb615j"]
+
+[ext_resource type="Theme" path="res://addons/modern_ui/themes/modern_ui_dark.tres" id="1_fm4dq"]
+[ext_resource type="Script" path="res://demo/lumina_showcase.gd" id="1_showcase"]
+
+[node name="LuminaShowcase" type="Control" unique_id=1332707737]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_fm4dq")
+script = ExtResource("1_showcase")
+
+[node name="BgRect" type="ColorRect" parent="." unique_id=1715990210]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0588235, 0.0666667, 0.0901961, 1)
+
+[node name="Margin" type="MarginContainer" parent="." unique_id=888716411]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 20
+
+[node name="RootVBox" type="VBoxContainer" parent="Margin" unique_id=187639936]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Header" type="HBoxContainer" parent="Margin/RootVBox" unique_id=398812657]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TitleBox" type="VBoxContainer" parent="Margin/RootVBox/Header" unique_id=724401851]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TitleLabel" type="Label" parent="Margin/RootVBox/Header/TitleBox" unique_id=277208347]
+layout_mode = 2
+theme_type_variation = &"HeaderLarge"
+text = "modern ui Showcase"
+
+[node name="SubtitleLabel" type="Label" parent="Margin/RootVBox/Header/TitleBox" unique_id=268470444]
+layout_mode = 2
+theme_type_variation = &"MutedLabel"
+text = "English · 简体中文 · 繁體中文 · 日本語 · العربية · עברית · ภาษาไทย · हिन्दी · Русский · Ελληνικά · Tiếng Việt ★ ⌘"
+autowrap_mode = 3
+
+[node name="RtlButton" type="Button" parent="Margin/RootVBox/Header" unique_id=1732448571]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+text = "Layout: LTR"
+
+[node name="ModeButton" type="Button" parent="Margin/RootVBox/Header" unique_id=266968219]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+theme_type_variation = &"PrimaryButton"
+text = "Switch to Light"
+
+[node name="HeaderSeparator" type="HSeparator" parent="Margin/RootVBox" unique_id=707012490]
+layout_mode = 2
+
+[node name="Tabs" type="TabContainer" parent="Margin/RootVBox" unique_id=986166990]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Controls & Inputs" type="ScrollContainer" parent="Margin/RootVBox/Tabs" unique_id=208836022]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="ControlsGrid" type="GridContainer" parent="Margin/RootVBox/Tabs/Controls & Inputs" unique_id=1229921465]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 16
+theme_override_constants/v_separation = 16
+columns = 2
+
+[node name="ButtonsCard" type="PanelContainer" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid" unique_id=338338144]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"CardPanel"
+
+[node name="VBox" type="VBoxContainer" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/ButtonsCard" unique_id=644978585]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="CardTitle" type="Label" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/ButtonsCard/VBox" unique_id=787293573]
+layout_mode = 2
+theme_type_variation = &"HeaderSmall"
+text = "Buttons & Variations"
+
+[node name="ButtonsFlow" type="HFlowContainer" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/ButtonsCard/VBox" unique_id=439957874]
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+
+[node name="DefaultButton" type="Button" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/ButtonsCard/VBox/ButtonsFlow" unique_id=1093626316]
+layout_mode = 2
+text = "Default"
+
+[node name="PrimaryButton" type="Button" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/ButtonsCard/VBox/ButtonsFlow" unique_id=872210948]
+layout_mode = 2
+theme_type_variation = &"PrimaryButton"
+text = "Primary"
+
+[node name="SuccessButton" type="Button" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/ButtonsCard/VBox/ButtonsFlow" unique_id=1162707231]
+layout_mode = 2
+theme_type_variation = &"SuccessButton"
+text = "Success"
+
+[node name="DangerButton" type="Button" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/ButtonsCard/VBox/ButtonsFlow" unique_id=787803716]
+layout_mode = 2
+theme_type_variation = &"DangerButton"
+text = "Danger"
+
+[node name="GhostButton" type="Button" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/ButtonsCard/VBox/ButtonsFlow" unique_id=659741945]
+layout_mode = 2
+theme_type_variation = &"GhostButton"
+text = "Ghost"
+
+[node name="FlatButton" type="Button" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/ButtonsCard/VBox/ButtonsFlow" unique_id=2126153785]
+layout_mode = 2
+theme_type_variation = &"FlatButton"
+text = "Flat"
+
+[node name="DisabledButton" type="Button" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/ButtonsCard/VBox/ButtonsFlow" unique_id=1842483190]
+layout_mode = 2
+disabled = true
+text = "Disabled"
+
+[node name="OptionButton" type="OptionButton" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/ButtonsCard/VBox" unique_id=2116944411]
+layout_mode = 2
+selected = 0
+item_count = 3
+popup/item_0/text = "Lumina Dark (Default)"
+popup/item_0/id = 0
+popup/item_1/text = "Lumina Light"
+popup/item_1/id = 1
+popup/item_2/text = "RTL Mirrored Check"
+popup/item_2/id = 2
+
+[node name="MenuRow" type="HBoxContainer" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/ButtonsCard/VBox" unique_id=1343623530]
+layout_mode = 2
+
+[node name="MenuButton" type="MenuButton" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/ButtonsCard/VBox/MenuRow" unique_id=1517688457]
+layout_mode = 2
+text = "MenuButton ▾"
+item_count = 5
+popup/item_0/text = "Enable Anti-Aliasing"
+popup/item_0/checkable = 1
+popup/item_0/checked = true
+popup/item_0/id = 0
+popup/item_1/text = "Option A"
+popup/item_1/checkable = 2
+popup/item_1/checked = true
+popup/item_1/id = 1
+popup/item_2/text = "Option B"
+popup/item_2/checkable = 2
+popup/item_2/id = 2
+popup/item_3/text = "Actions"
+popup/item_3/id = 3
+popup/item_3/separator = true
+popup/item_4/text = "Disabled Action"
+popup/item_4/id = 4
+popup/item_4/disabled = true
+
+[node name="OpenFileDialogButton" type="Button" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/ButtonsCard/VBox/MenuRow" unique_id=1381594113]
+layout_mode = 2
+text = "Open FileDialog"
+
+[node name="OpenAcceptDialogButton" type="Button" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/ButtonsCard/VBox/MenuRow" unique_id=1331325204]
+layout_mode = 2
+text = "Open Dialog"
+
+[node name="LinkButton" type="LinkButton" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/ButtonsCard/VBox" unique_id=709528776]
+layout_mode = 2
+text = "Lumina Theme Documentation Link"
+
+[node name="TogglesCard" type="PanelContainer" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid" unique_id=2137674742]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"CardPanel"
+
+[node name="VBox" type="VBoxContainer" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/TogglesCard" unique_id=1031996706]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="CardTitle" type="Label" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/TogglesCard/VBox" unique_id=2083053190]
+layout_mode = 2
+theme_type_variation = &"HeaderSmall"
+text = "Toggles, Sliders & Progress"
+
+[node name="CheckBoxChecked" type="CheckBox" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/TogglesCard/VBox" unique_id=680357622]
+layout_mode = 2
+button_pressed = true
+text = "CheckBox (Checked)"
+
+[node name="CheckBoxDisabled" type="CheckBox" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/TogglesCard/VBox" unique_id=887602448]
+layout_mode = 2
+disabled = true
+button_pressed = true
+text = "CheckBox (Disabled)"
+
+[node name="CheckButtonOn" type="CheckButton" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/TogglesCard/VBox" unique_id=1363835967]
+layout_mode = 2
+button_pressed = true
+text = "CheckButton Toggle (Test RTL!)"
+
+[node name="CheckButtonOff" type="CheckButton" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/TogglesCard/VBox" unique_id=368588627]
+layout_mode = 2
+text = "CheckButton Off"
+
+[node name="DemoSlider" type="HSlider" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/TogglesCard/VBox" unique_id=400622299]
+layout_mode = 2
+value = 64.0
+tick_count = 5
+ticks_on_borders = true
+
+[node name="DemoProgressBar" type="ProgressBar" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/TogglesCard/VBox" unique_id=400626360]
+unique_name_in_owner = true
+layout_mode = 2
+value = 64.0
+
+[node name="SpinRow" type="HBoxContainer" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/TogglesCard/VBox" unique_id=1718209173]
+layout_mode = 2
+
+[node name="SpinBox" type="SpinBox" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/TogglesCard/VBox/SpinRow" unique_id=1603028402]
+layout_mode = 2
+size_flags_horizontal = 3
+value = 42.0
+
+[node name="ColorPickerButton" type="ColorPickerButton" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/TogglesCard/VBox/SpinRow" unique_id=932684509]
+custom_minimum_size = Vector2(64, 32)
+layout_mode = 2
+color = Color(0.356863, 0.552941, 0.937255, 1)
+
+[node name="FoldableCard" type="PanelContainer" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid" unique_id=1086402290]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"CardPanel"
+
+[node name="VBox" type="VBoxContainer" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/FoldableCard" unique_id=353644451]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="CardTitle" type="Label" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/FoldableCard/VBox" unique_id=863161938]
+layout_mode = 2
+theme_type_variation = &"HeaderSmall"
+text = "Panels & Badges"
+
+[node name="NotePanel" type="PanelContainer" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/FoldableCard/VBox" unique_id=1850375423]
+layout_mode = 2
+
+[node name="NoteLabel" type="Label" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/FoldableCard/VBox/NotePanel" unique_id=1400964123]
+layout_mode = 2
+text = "Clean rounded panels, crisp border separation, and mirrored controls for RTL (Godot 4.1+)."
+autowrap_mode = 3
+
+[node name="BadgeRow" type="HFlowContainer" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/FoldableCard/VBox" unique_id=722712952]
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+
+[node name="BadgeGodot" type="Label" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/FoldableCard/VBox/BadgeRow" unique_id=1311507767]
+layout_mode = 2
+theme_type_variation = &"BadgeLabel"
+text = "Godot 4.8"
+
+[node name="BadgeControls" type="Label" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/FoldableCard/VBox/BadgeRow" unique_id=1014167058]
+layout_mode = 2
+theme_type_variation = &"BadgeLabel"
+text = "69 Controls"
+
+[node name="BadgeVariants" type="Label" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/FoldableCard/VBox/BadgeRow" unique_id=1982724624]
+layout_mode = 2
+theme_type_variation = &"BadgeLabel"
+text = "Dark + Light"
+
+[node name="BadgeFonts" type="Label" parent="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/FoldableCard/VBox/BadgeRow" unique_id=693860322]
+layout_mode = 2
+theme_type_variation = &"BadgeLabel"
+text = "Multilingual OFL"
+
+[node name="Text & Code" type="HSplitContainer" parent="Margin/RootVBox/Tabs" unique_id=121159516]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="LeftPane" type="VBoxContainer" parent="Margin/RootVBox/Tabs/Text & Code" unique_id=286924309]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LineEdit" type="LineEdit" parent="Margin/RootVBox/Tabs/Text & Code/LeftPane" unique_id=1810095159]
+layout_mode = 2
+placeholder_text = "Search or type multilingual text... 搜索 / 検索 / بحث"
+clear_button_enabled = true
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Margin/RootVBox/Tabs/Text & Code/LeftPane" unique_id=727948724]
+layout_mode = 2
+size_flags_vertical = 3
+bbcode_enabled = true
+text = "[b]Bold[/b] · [i]Italic[/i] · [b][i]Bold Italic[/i][/b] · [code]JetBrains Mono[/code]
+
+[hr]
+你好世界！こんにちは！مرحبا بالعالم! Привет мир! สวัสดีชาวโลก!"
+
+[node name="CodeEdit" type="CodeEdit" parent="Margin/RootVBox/Tabs/Text & Code" unique_id=1930841187]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "# Lumina Theme — CodeEdit Preview
+func apply_theme(node: Control) -> void:
+	# 支持中文注释与等宽代码对齐
+	ModernUI.apply_dark(node)
+	print(\"Ready!\")
+"
+gutters_draw_breakpoints_gutter = true
+gutters_draw_bookmarks = true
+gutters_draw_line_numbers = true
+gutters_draw_fold_gutter = true
+
+[node name="Tree & ItemList" type="HSplitContainer" parent="Margin/RootVBox/Tabs" unique_id=1589387924]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 2
+
+[node name="DemoTree" type="Tree" parent="Margin/RootVBox/Tabs/Tree & ItemList" unique_id=1156717020]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+columns = 2
+column_titles_visible = true
+
+[node name="DemoItemList" type="ItemList" parent="Margin/RootVBox/Tabs/Tree & ItemList" unique_id=1987274208]
+layout_mode = 2
+size_flags_horizontal = 3
+item_count = 7
+item_0/text = "Inter Variable (Latin/Cyrillic/Greek/Vietnamese)"
+item_1/text = "Noto Sans SC (中文 / CJK / かな)"
+item_2/text = "Noto Sans Arabic (العربية)"
+item_3/text = "Noto Sans Hebrew (עברית)"
+item_4/text = "Noto Sans Thai (ไทย)"
+item_5/text = "Noto Sans Devanagari (हिन्दी)"
+item_6/text = "JetBrains Mono (Code)"
+
+[node name="GraphEdit" type="GraphEdit" parent="Margin/RootVBox/Tabs" unique_id=930531683]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+metadata/_tab_index = 3
+
+[node name="PaletteSource" type="GraphNode" parent="Margin/RootVBox/Tabs/GraphEdit" unique_id=1156758273]
+layout_mode = 0
+offset_left = 60.0
+offset_top = 80.0
+offset_right = 260.0
+offset_bottom = 190.0
+mouse_filter = 1
+position_offset = Vector2(60, 80)
+title = "Palette Source"
+slot/0/left_enabled = false
+slot/0/left_type = 0
+slot/0/left_color = Color(1, 1, 1, 1)
+slot/0/left_icon = null
+slot/0/right_enabled = true
+slot/0/right_type = 0
+slot/0/right_color = Color(0.356863, 0.552941, 0.937255, 1)
+slot/0/right_icon = null
+slot/0/draw_stylebox = true
+
+[node name="SourceLabel" type="Label" parent="Margin/RootVBox/Tabs/GraphEdit/PaletteSource" unique_id=1177140926]
+layout_mode = 2
+text = "Accent #5B8DEF"
+
+[node name="ThemeOutput" type="GraphNode" parent="Margin/RootVBox/Tabs/GraphEdit" unique_id=929914045]
+layout_mode = 0
+offset_left = 360.0
+offset_top = 100.0
+offset_right = 560.0
+offset_bottom = 210.0
+mouse_filter = 1
+position_offset = Vector2(360, 100)
+title = "Theme Output"
+slot/0/left_enabled = true
+slot/0/left_type = 0
+slot/0/left_color = Color(0.356863, 0.552941, 0.937255, 1)
+slot/0/left_icon = null
+slot/0/right_enabled = false
+slot/0/right_type = 0
+slot/0/right_color = Color(1, 1, 1, 1)
+slot/0/right_icon = null
+slot/0/draw_stylebox = true
+
+[node name="OutputLabel" type="Label" parent="Margin/RootVBox/Tabs/GraphEdit/ThemeOutput" unique_id=241000175]
+layout_mode = 2
+text = "Lumina Dark / Light"
+
+[node name="FileDialog" type="FileDialog" parent="." unique_id=1727004379]
+unique_name_in_owner = true
+title = "Lumina FileDialog Preview"
+size = Vector2i(720, 480)
+
+[node name="AcceptDialog" type="AcceptDialog" parent="." unique_id=682132048]
+unique_name_in_owner = true
+title = "Lumina AcceptDialog"
+dialog_text = "All 69 Godot 4.8 theme types are styled in both Dark & Light modes!"
+
+[connection signal="pressed" from="Margin/RootVBox/Header/RtlButton" to="." method="_on_rtl_button_pressed"]
+[connection signal="pressed" from="Margin/RootVBox/Header/ModeButton" to="." method="_on_mode_button_pressed"]
+[connection signal="pressed" from="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/ButtonsCard/VBox/MenuRow/OpenFileDialogButton" to="." method="_on_open_file_dialog_pressed"]
+[connection signal="pressed" from="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/ButtonsCard/VBox/MenuRow/OpenAcceptDialogButton" to="." method="_on_open_accept_dialog_pressed"]
+[connection signal="value_changed" from="Margin/RootVBox/Tabs/Controls & Inputs/ControlsGrid/TogglesCard/VBox/DemoSlider" to="." method="_on_demo_slider_value_changed"]
