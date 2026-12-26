@@ -1,0 +1,46 @@
+[gd_resource type="FontVariation" format=3 uid="uid://ded6vdah4dvop"]
+
+[ext_resource type="FontFile" uid="uid://k7yjpcuscq6k" path="res://addons/modren_ui/fonts/Inter-Italic.ttf" id="1_l5dig"]
+[ext_resource type="FontFile" uid="uid://bgnpbdjgf8bpo" path="res://addons/modren_ui/fonts/NotoSansSC-Variable.ttf" id="2_whdt5"]
+[ext_resource type="FontFile" uid="uid://caxudckxohc13" path="res://addons/modren_ui/fonts/NotoSansArabic-Variable.ttf" id="3_i54me"]
+[ext_resource type="FontFile" uid="uid://d0a1jva0h8xot" path="res://addons/modren_ui/fonts/NotoSansHebrew-Variable.ttf" id="4_1bu0u"]
+[ext_resource type="FontFile" uid="uid://cruxgl0m7ens0" path="res://addons/modren_ui/fonts/NotoSansThai-Variable.ttf" id="5_fcw5w"]
+[ext_resource type="FontFile" uid="uid://c7i136w1rxstd" path="res://addons/modren_ui/fonts/NotoSansDevanagari-Variable.ttf" id="6_5ouu2"]
+[ext_resource type="FontFile" uid="uid://cwuvajha0e70w" path="res://addons/modren_ui/fonts/NotoSansSymbols2-Regular.ttf" id="7_ycbuq"]
+
+[sub_resource type="FontVariation" id="FontVariation_1vkv5"]
+base_font = ExtResource("2_whdt5")
+variation_opentype = {
+2003265652: 750
+}
+
+[sub_resource type="FontVariation" id="FontVariation_gudxl"]
+base_font = ExtResource("3_i54me")
+variation_opentype = {
+2003265652: 700
+}
+
+[sub_resource type="FontVariation" id="FontVariation_fi6by"]
+base_font = ExtResource("4_1bu0u")
+variation_opentype = {
+2003265652: 700
+}
+
+[sub_resource type="FontVariation" id="FontVariation_u2y3f"]
+base_font = ExtResource("5_fcw5w")
+variation_opentype = {
+2003265652: 700
+}
+
+[sub_resource type="FontVariation" id="FontVariation_xd05j"]
+base_font = ExtResource("6_5ouu2")
+variation_opentype = {
+2003265652: 700
+}
+
+[resource]
+fallbacks = Array[Font]([SubResource("FontVariation_1vkv5"), SubResource("FontVariation_gudxl"), SubResource("FontVariation_fi6by"), SubResource("FontVariation_u2y3f"), SubResource("FontVariation_xd05j"), ExtResource("7_ycbuq")])
+base_font = ExtResource("1_l5dig")
+variation_opentype = {
+2003265652: 700
+}

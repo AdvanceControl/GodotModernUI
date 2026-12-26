@@ -1,0 +1,46 @@
+[gd_resource type="FontVariation" format=3 uid="uid://cgd76h14rrixw"]
+
+[ext_resource type="FontFile" uid="uid://c0neyv3scc3co" path="res://addons/modren_ui/fonts/Inter-Regular.ttf" id="1_ga8gu"]
+[ext_resource type="FontFile" uid="uid://bgnpbdjgf8bpo" path="res://addons/modren_ui/fonts/NotoSansSC-Variable.ttf" id="2_e35qn"]
+[ext_resource type="FontFile" uid="uid://caxudckxohc13" path="res://addons/modren_ui/fonts/NotoSansArabic-Variable.ttf" id="3_c6qiw"]
+[ext_resource type="FontFile" uid="uid://d0a1jva0h8xot" path="res://addons/modren_ui/fonts/NotoSansHebrew-Variable.ttf" id="4_d3hd4"]
+[ext_resource type="FontFile" uid="uid://cruxgl0m7ens0" path="res://addons/modren_ui/fonts/NotoSansThai-Variable.ttf" id="5_eoid5"]
+[ext_resource type="FontFile" uid="uid://c7i136w1rxstd" path="res://addons/modren_ui/fonts/NotoSansDevanagari-Variable.ttf" id="6_ot4m8"]
+[ext_resource type="FontFile" uid="uid://cwuvajha0e70w" path="res://addons/modren_ui/fonts/NotoSansSymbols2-Regular.ttf" id="7_b0dl7"]
+
+[sub_resource type="FontVariation" id="FontVariation_vfnpk"]
+base_font = ExtResource("2_e35qn")
+variation_opentype = {
+2003265652: 650
+}
+
+[sub_resource type="FontVariation" id="FontVariation_55ymq"]
+base_font = ExtResource("3_c6qiw")
+variation_opentype = {
+2003265652: 600
+}
+
+[sub_resource type="FontVariation" id="FontVariation_hhh4v"]
+base_font = ExtResource("4_d3hd4")
+variation_opentype = {
+2003265652: 600
+}
+
+[sub_resource type="FontVariation" id="FontVariation_nwt7d"]
+base_font = ExtResource("5_eoid5")
+variation_opentype = {
+2003265652: 600
+}
+
+[sub_resource type="FontVariation" id="FontVariation_8gxm5"]
+base_font = ExtResource("6_ot4m8")
+variation_opentype = {
+2003265652: 600
+}
+
+[resource]
+fallbacks = Array[Font]([SubResource("FontVariation_vfnpk"), SubResource("FontVariation_55ymq"), SubResource("FontVariation_hhh4v"), SubResource("FontVariation_nwt7d"), SubResource("FontVariation_8gxm5"), ExtResource("7_b0dl7")])
+base_font = ExtResource("1_ga8gu")
+variation_opentype = {
+2003265652: 600
+}
