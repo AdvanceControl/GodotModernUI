@@ -1,0 +1,46 @@
+[gd_resource type="FontVariation" format=3]
+
+[ext_resource type="FontFile" path="res://addons/modern_ui/fonts/Inter-Regular.ttf" id="1_hhe7f"]
+[ext_resource type="FontFile" path="res://addons/modern_ui/fonts/NotoSansSC-Variable.ttf" id="2_bbsmd"]
+[ext_resource type="FontFile" path="res://addons/modern_ui/fonts/NotoSansArabic-Variable.ttf" id="3_ue3pw"]
+[ext_resource type="FontFile" path="res://addons/modern_ui/fonts/NotoSansHebrew-Variable.ttf" id="4_tldac"]
+[ext_resource type="FontFile" path="res://addons/modern_ui/fonts/NotoSansThai-Variable.ttf" id="5_ahehr"]
+[ext_resource type="FontFile" path="res://addons/modern_ui/fonts/NotoSansDevanagari-Variable.ttf" id="6_rtu0x"]
+[ext_resource type="FontFile" path="res://addons/modern_ui/fonts/NotoSansSymbols2-Regular.ttf" id="7_trpla"]
+
+[sub_resource type="FontVariation" id="FontVariation_d43h6"]
+base_font = ExtResource("2_bbsmd")
+variation_opentype = {
+2003265652: 550
+}
+
+[sub_resource type="FontVariation" id="FontVariation_x6fbh"]
+base_font = ExtResource("3_ue3pw")
+variation_opentype = {
+2003265652: 500
+}
+
+[sub_resource type="FontVariation" id="FontVariation_iykks"]
+base_font = ExtResource("4_tldac")
+variation_opentype = {
+2003265652: 500
+}
+
+[sub_resource type="FontVariation" id="FontVariation_aw1dt"]
+base_font = ExtResource("5_ahehr")
+variation_opentype = {
+2003265652: 500
+}
+
+[sub_resource type="FontVariation" id="FontVariation_iuqhf"]
+base_font = ExtResource("6_rtu0x")
+variation_opentype = {
+2003265652: 500
+}
+
+[resource]
+fallbacks = Array[Font]([SubResource("FontVariation_d43h6"), SubResource("FontVariation_x6fbh"), SubResource("FontVariation_iykks"), SubResource("FontVariation_aw1dt"), SubResource("FontVariation_iuqhf"), ExtResource("7_trpla")])
+base_font = ExtResource("1_hhe7f")
+variation_opentype = {
+2003265652: 500
+}
